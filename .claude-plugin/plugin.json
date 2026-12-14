@@ -21,5 +21,8 @@
     "e-commerce",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://printlooper.com/privacy"
+  "privacyPolicyUrl": "https://printlooper.com/privacy",
+  "supportUrl": "https://printlooper.com/contact",
+  "documentationUrl": "https://printlooper.com/integrations/ai-assistants",
+  "termsOfServiceUrl": "https://printlooper.com/terms"
 }
