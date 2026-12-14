@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "printlooper": {
+      "type": "http",
+      "url": "https://api.printlooper.com/mcp"
+    }
+  }
+}

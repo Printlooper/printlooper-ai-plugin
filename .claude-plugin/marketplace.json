@@ -1,0 +1,15 @@
+{
+  "name": "printlooper",
+  "description": "Printlooper's plugin for Claude Code: the Printlooper MCP server for 3D printing.",
+  "owner": {
+    "name": "Printlooper",
+    "email": "support@printlooper.com"
+  },
+  "plugins": [
+    {
+      "name": "printlooper",
+      "source": "./",
+      "description": "Search 3D printable designs, print shops, materials and hardware parts, check that your own model can be printed and get a link to order a print. Connect a Printlooper account to manage listings, photos, orders and earnings, or run a print shop from a chat."
+    }
+  ]
+}

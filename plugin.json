@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "printlooper",
+  "version": "1.0.0",
+  "description": "Search 3D printable designs, print shops, materials and hardware parts, check that your own model can be printed and get a link to order a print. Connect a Printlooper account to manage listings, photos, orders and earnings, or run a print shop from a chat.",
+  "author": {
+    "name": "Printlooper",
+    "email": "support@printlooper.com",
+    "url": "https://printlooper.com"
+  },
+  "homepage": "https://printlooper.com",
+  "repository": "https://github.com/Printlooper/printlooper-ai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "3d-printing",
+    "3d-models",
+    "stl",
+    "print-on-demand",
+    "print-shops",
+    "marketplace",
+    "e-commerce",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "printlooper": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

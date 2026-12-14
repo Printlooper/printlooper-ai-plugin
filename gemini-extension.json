@@ -1,0 +1,10 @@
+{
+  "name": "printlooper",
+  "version": "1.0.0",
+  "description": "Search 3D printable designs, print shops, materials and hardware parts, check that your own model can be printed and get a link to order a print. Connect a Printlooper account to manage listings, photos, orders and earnings, or run a print shop from a chat.",
+  "mcpServers": {
+    "printlooper": {
+      "httpUrl": "https://api.printlooper.com/mcp"
+    }
+  }
+}
